@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">laba_6</string>
+    <string name="text_view1">Виберіть валюту:</string>
+    <string name="text_view2">Конвертувати в:</string>
+    <string name="text_view3">Введіть суму:</string>
+    <string name="text_view4">Результат:</string>
+    <string name="text_view5">Курс:</string>
+    <string name="radio_btn1">Покупка</string>
+    <string name="radio_btn2">Продаж</string>
+    <string name="radio_btn3">НБУ</string>
+    <string name="btn1">Конвертувати</string>
+    <string name="btn2">Поміняти валюти місцями</string>
+</resources>
